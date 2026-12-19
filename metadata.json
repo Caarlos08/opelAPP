@@ -1,0 +1,6 @@
+{
+  "name": "Frontera EV",
+  "description": "Aplicación rápida y fluida para controlar tu Opel Frontera Eléctrico con alertas push eficientes, gestión de carga, climatización y widgets de pantalla de inicio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

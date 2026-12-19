@@ -1,0 +1,22 @@
+{
+  "appId": "com.fronteraev.gs",
+  "appName": "Frontera EV",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#08090B"
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#08090B"
+    },
+    "SplashScreen": {
+      "backgroundColor": "#08090B",
+      "launchAutoHide": true
+    }
+  }
+}
